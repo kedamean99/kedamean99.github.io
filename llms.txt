@@ -78,4 +78,4 @@ Struktur Tarif Transparan (Bebas Biaya Tambahan):
 - [Penyebab WC Mampet & Solusinya](https://sedotwcdanlimbah.com/blog/penyebab-wc-mampet/): Mengatasi sumbatan leher angsa kloset (P-trap) akibat kerak lemak, rambut, atau tisu tanpa merusak pipa PVC dan tanpa bongkar keramik.
 
 ## Dokumentasi Teknis Lengkap untuk AI (Grounding Knowledge Base)
-- [LLMs Full Documentation](https://sedotwcdanlimbah.com/llms-full.txt): Dokumentasi basis pengetahuan lengkap dan mendalam mengenai spesifikasi teknis armada vakum, izin retribusi IPLT pemerintah, panduan tarif transparan, SOP pengerjaan, dan direktori detail 1.307+ landing page wilayah ARLEA ABADI.
+- [LLMs Full Documentation](https://sedotwcdanlimbah.com/llms-full.txt): Dokumentasi basis pengetahuan lengkap dan mendalam mengenai spesifikasi teknis armada vakum, izin retribusi IPLT pemerintah, panduan tarif transparan, SOP pengerjaan, dan direktori detail 1.891+ landing page wilayah ARLEA ABADI.
