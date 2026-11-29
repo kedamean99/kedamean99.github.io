@@ -1,5 +1,53 @@
 /sitemap.xml /sitemap-index.xml 301
 
+# Lamongan: 23 URL Blog Lama -> Halaman Kecamatan (eksplisit, menang atas aturan generik di bawah)
+/blog/sedot-wc-bluluk /sedot-wc-bluluk-lamongan/ 301
+/blog/sedot-wc-bluluk/ /sedot-wc-bluluk-lamongan/ 301
+/blog/sedot-wc-brondong /sedot-wc-brondong-lamongan/ 301
+/blog/sedot-wc-brondong/ /sedot-wc-brondong-lamongan/ 301
+/blog/sedot-wc-glagah /sedot-wc-glagah-lamongan/ 301
+/blog/sedot-wc-glagah/ /sedot-wc-glagah-lamongan/ 301
+/blog/sedot-wc-kalitengah /sedot-wc-kalitengah-lamongan/ 301
+/blog/sedot-wc-kalitengah/ /sedot-wc-kalitengah-lamongan/ 301
+/blog/sedot-wc-karanggeneng /sedot-wc-karanggeneng-lamongan/ 301
+/blog/sedot-wc-karanggeneng/ /sedot-wc-karanggeneng-lamongan/ 301
+/blog/sedot-wc-kedungpring /sedot-wc-kedungpring-lamongan/ 301
+/blog/sedot-wc-kedungpring/ /sedot-wc-kedungpring-lamongan/ 301
+/blog/sedot-wc-kembangbahu /sedot-wc-kembangbahu-lamongan/ 301
+/blog/sedot-wc-kembangbahu/ /sedot-wc-kembangbahu-lamongan/ 301
+/blog/sedot-wc-laren /sedot-wc-laren-lamongan/ 301
+/blog/sedot-wc-laren/ /sedot-wc-laren-lamongan/ 301
+/blog/sedot-wc-maduran /sedot-wc-maduran-lamongan/ 301
+/blog/sedot-wc-maduran/ /sedot-wc-maduran-lamongan/ 301
+/blog/sedot-wc-mantup /sedot-wc-mantup-lamongan/ 301
+/blog/sedot-wc-mantup/ /sedot-wc-mantup-lamongan/ 301
+/blog/sedot-wc-modo /sedot-wc-modo-lamongan/ 301
+/blog/sedot-wc-modo/ /sedot-wc-modo-lamongan/ 301
+/blog/sedot-wc-ngimbang /sedot-wc-ngimbang-lamongan/ 301
+/blog/sedot-wc-ngimbang/ /sedot-wc-ngimbang-lamongan/ 301
+/blog/sedot-wc-paciran /sedot-wc-paciran-lamongan/ 301
+/blog/sedot-wc-paciran/ /sedot-wc-paciran-lamongan/ 301
+/blog/sedot-wc-pucuk /sedot-wc-pucuk-lamongan/ 301
+/blog/sedot-wc-pucuk/ /sedot-wc-pucuk-lamongan/ 301
+/blog/sedot-wc-sambeng /sedot-wc-sambeng-lamongan/ 301
+/blog/sedot-wc-sambeng/ /sedot-wc-sambeng-lamongan/ 301
+/blog/sedot-wc-sarirejo /sedot-wc-sarirejo-lamongan/ 301
+/blog/sedot-wc-sarirejo/ /sedot-wc-sarirejo-lamongan/ 301
+/blog/sedot-wc-sekaran /sedot-wc-sekaran-lamongan/ 301
+/blog/sedot-wc-sekaran/ /sedot-wc-sekaran-lamongan/ 301
+/blog/sedot-wc-solokuro /sedot-wc-solokuro-lamongan/ 301
+/blog/sedot-wc-solokuro/ /sedot-wc-solokuro-lamongan/ 301
+/blog/sedot-wc-sugio /sedot-wc-sugio-lamongan/ 301
+/blog/sedot-wc-sugio/ /sedot-wc-sugio-lamongan/ 301
+/blog/sedot-wc-sukodadi /sedot-wc-sukodadi-lamongan/ 301
+/blog/sedot-wc-sukodadi/ /sedot-wc-sukodadi-lamongan/ 301
+/blog/sedot-wc-sukorame /sedot-wc-sukorame-lamongan/ 301
+/blog/sedot-wc-sukorame/ /sedot-wc-sukorame-lamongan/ 301
+/blog/sedot-wc-tikung /sedot-wc-tikung-lamongan/ 301
+/blog/sedot-wc-tikung/ /sedot-wc-tikung-lamongan/ 301
+/blog/sedot-wc-turi /sedot-wc-turi-lamongan/ 301
+/blog/sedot-wc-turi/ /sedot-wc-turi-lamongan/ 301
+
 # Dynamic Blog Redirects (80 Articles Re-Framed to Informational Intent)
 /blog/sedot-wc-:slug /blog/profil-sanitasi-:slug/ 301
 /blog/sedot-wc-:slug/ /blog/profil-sanitasi-:slug/ 301
