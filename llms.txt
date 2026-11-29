@@ -18,7 +18,7 @@ Struktur Tarif Transparan (Bebas Biaya Tambahan):
 ## Cakupan Wilayah Layanan (6 Provinsi)
 
 ### 0. Hub Provinsi Kalimantan & Sulawesi
-- [Hub Sedot WC Sulawesi Selatan](https://sedotwcdanlimbah.com/sedot-wc-sulawesi-selatan/): Layanan sanitasi dan sedot WC 24 jam di 24 kabupaten/kota Sulawesi Selatan (Makassar, Gowa, Maros, Parepare, Palopo, dll.).
+- [Hub Sedot WC Sulawesi Selatan](https://sedotwcdanlimbah.com/sedot-wc-sulawesi-selatan/): Layanan sanitasi dan sedot WC 24 jam di 23 kabupaten/kota di daratan Sulawesi Selatan (Makassar, Gowa, Maros, Parepare, Palopo, dll.).
 - [Hub Sedot WC Kalimantan Selatan](https://sedotwcdanlimbah.com/sedot-wc-kalimantan-selatan/): Layanan sanitasi dan sedot WC 24 jam di 13 kabupaten/kota Kalimantan Selatan (Banjarmasin, Banjarbaru, Banjar, Tanah Laut, dll.).
 - [Hub Sedot WC Kalimantan Timur](https://sedotwcdanlimbah.com/sedot-wc-kalimantan-timur/): Layanan sanitasi dan sedot WC 24 jam di 10 kabupaten/kota Kalimantan Timur (Samarinda, Balikpapan, Bontang, Kutai Kartanegara, dll.).
 
