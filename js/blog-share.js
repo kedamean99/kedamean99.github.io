@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-share-copy]').forEach(function(b){b.addEventListener('click',function(){var u=b.getAttribute('data-share-copy');if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.style.background='#16A34A';setTimeout(function(){b.style.background='#64748B';},1600);});}});});
