@@ -101,4 +101,8 @@ document.addEventListener('click',function(e){
   var wrap=document.getElementById('city-search');
   if(!box.classList.contains('hidden')&&wrap&&!wrap.contains(e.target)){closeBox();}
 });
+try{
+  var q0=new URLSearchParams(window.location.search).get('q');
+  if(q0){input.value=q0;loadCities().then(function(){render(q0);});}
+}catch(e){}
 })();
