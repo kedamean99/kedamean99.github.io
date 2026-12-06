@@ -23,7 +23,7 @@ function loadCities(){
   return loading;
 }
 function row(idx,href,extra,label,badge){
-  return '<a id="city-opt-'+idx+'" role="option" aria-selected="false" href="'+esc(href)+'"'+extra+' style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;min-height:44px;color:#0F172A;font-size:14px;font-weight:700;text-decoration:none;border-bottom:1px solid #F1F5F9;"><span>'+label+'</span>'+badge+'</a>';
+  return '<a id="city-opt-'+idx+'" role="option" aria-selected="false" href="'+esc(href)+'"'+extra+' class="cs-opt"><span>'+label+'</span>'+badge+'</a>';
 }
 function closeBox(){
   box.classList.add('hidden');
@@ -56,10 +56,10 @@ function render(raw){
   if(!q){closeBox();return;}
   if(!cities){
     if(failed){
-      openBox(row(0,waUrl(q),' target="_blank" rel="noopener noreferrer"','Tanyakan armada untuk &ldquo;'+esc(q)+'&rdquo;','<span style="font-size:11px;font-weight:700;color:#087A48;">WhatsApp &rarr;</span>'));
+      openBox(row(0,waUrl(q),' target="_blank" rel="noopener noreferrer"','Tanyakan armada untuk &ldquo;'+esc(q)+'&rdquo;','<span class="cs-badge-wa">WhatsApp &rarr;</span>'));
       return;
     }
-    openBox('<div style="padding:12px 14px;color:#475569;font-size:13px;font-weight:600;">Memuat daftar wilayah...</div>');
+    openBox('<div class="cs-loading">Memuat daftar wilayah...</div>');
     loadCities().then(function(){render(input.value);});
     return;
   }
@@ -77,11 +77,11 @@ function render(raw){
     var item=matches[j];
     var href=item.u||waUrl(item.n);
     var extra=item.u?'':' target="_blank" rel="noopener noreferrer"';
-    var badge=item.u?'<span style="font-size:11px;font-weight:700;color:#007A7A;">Lihat Area &rarr;</span>':'<span style="font-size:11px;font-weight:700;color:#087A48;">WhatsApp &rarr;</span>';
+    var badge=item.u?'<span class="cs-badge-area">Lihat Area &rarr;</span>':'<span class="cs-badge-wa">WhatsApp &rarr;</span>';
     html+=row(idx++,href,extra,esc(item.n),badge);
   }
   if(!exact){
-    html+=row(idx++,waUrl(q),' target="_blank" rel="noopener noreferrer"','Sedot WC di &ldquo;'+esc(q)+'&rdquo;','<span style="font-size:11px;font-weight:700;color:#087A48;">WhatsApp &rarr;</span>');
+    html+=row(idx++,waUrl(q),' target="_blank" rel="noopener noreferrer"','Sedot WC di &ldquo;'+esc(q)+'&rdquo;','<span class="cs-badge-wa">WhatsApp &rarr;</span>');
   }
   openBox(html);
 }
