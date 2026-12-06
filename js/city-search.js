@@ -45,7 +45,7 @@ function setActive(idx){
   for(var i=0;i<opts.length;i++){
     var on=i===idx;
     opts[i].setAttribute('aria-selected',on?'true':'false');
-    opts[i].style.background=on?'#F1F5F9':'#FFFFFF';
+    opts[i].classList.toggle('cs-opt-active',on);
   }
   activeIdx=idx;
   input.setAttribute('aria-activedescendant',opts[idx].id);
