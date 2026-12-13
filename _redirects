@@ -48,6 +48,12 @@
 /blog/sedot-wc-turi /sedot-wc-turi-lamongan/ 301
 /blog/sedot-wc-turi/ /sedot-wc-turi-lamongan/ 301
 
+# Perbaikan 13 Des 2026: 2 URL blog lama yang ujungnya 404 (eksplisit, menang atas aturan generik di bawah)
+/blog/sedot-wc-jatipuro /sedot-wc-jatipuro-karanganyar/ 301
+/blog/sedot-wc-jatipuro/ /sedot-wc-jatipuro-karanganyar/ 301
+/blog/sedot-wc-jemar /sedot-wc-jenar-sragen/ 301
+/blog/sedot-wc-jemar/ /sedot-wc-jenar-sragen/ 301
+
 # Dynamic Blog Redirects (80 Articles Re-Framed to Informational Intent)
 /blog/sedot-wc-:slug /blog/profil-sanitasi-:slug/ 301
 /blog/sedot-wc-:slug/ /blog/profil-sanitasi-:slug/ 301
