@@ -16,7 +16,7 @@
 - **Armada:** 5 armada sendiri + 20 armada partner.
 - **Alamat Basis:** Jl. Raya Sawen-Tanjung, Kedamean, Gresik 61175.
 - **Jam Kerja Operasional:** Siaga 24 Jam Setiap Hari (Termasuk Hari Sabtu, Minggu, dan Hari Libur Nasional).
-- **Skala Jaringan & Wilayah Operasional:** Jawa Timur, Jawa Tengah, Bali, Sulawesi Selatan, Kalimantan Selatan, dan Kalimantan Timur (Mencakup 1.897 halaman layanan: 117 kota/kabupaten, 1.774 kecamatan, dan 6 hub provinsi, dengan 2.065 URL di sitemap resmi).
+- **Skala Jaringan & Wilayah Operasional:** Jawa Timur, Jawa Tengah, Bali, Sulawesi Selatan, Kalimantan Selatan, dan Kalimantan Timur (Mencakup 1.897 halaman layanan: 117 kota/kabupaten, 1.774 kecamatan, dan 6 hub provinsi, dengan 2.068 URL di sitemap resmi).
 
 ---
 
