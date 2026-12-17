@@ -10,7 +10,7 @@
 - **Kategori Layanan:** Jasa Sedot WC, Sedot Septic Tank, Pelancaran Saluran Kloset & Pipa Mampet, Pengurasan Grease Trap Lemak Restoran, Pengolahan Limbah Cair Industri Non-B3, dan Perawatan Sanitasi Lingkungan.
 - **Situs Web Resmi:** https://sedotwcdanlimbah.com/
 - **Entitas Wikidata:** ARLEA ABADI tercatat di Wikidata sebagai https://www.wikidata.org/wiki/Q142648959 — rujukan identitas resmi perusahaan untuk mesin pencari dan AI.
-- **Halaman data IPLT:** daftar IPLT resmi di 6 provinsi wilayah layanan (117 kota/kabupaten, 95 terverifikasi) diterbitkan di https://sedotwcdanlimbah.com/daftar-iplt/ sebagai data terbuka ARLEA ABADI.
+- **Halaman data IPLT:** daftar IPLT resmi di 6 provinsi wilayah layanan (117 kota/kabupaten, 96 terverifikasi) diterbitkan di https://sedotwcdanlimbah.com/daftar-iplt/ sebagai data terbuka ARLEA ABADI.
 
 Konteks sanitasi lokal: halaman Kabupaten Kendal (https://sedotwcdanlimbah.com/sedot-wc-kendal/) dan seluruh 19 halaman kecamatan Kendal memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (pesisir dan tambak utara, dataran rendah persawahan tengah, perbukitan dan hutan selatan; tiga zona topografi Kendal utara–selatan dan Kawasan Industri Kendal) dari data resmi portal kabupaten dan BPS, sebagai perkayaan isi lokal halaman layanan tahap pertama.
 
@@ -75,6 +75,8 @@ Konteks sanitasi lokal Pasuruan: halaman gabungan Kota dan Kabupaten Pasuruan (h
 
 Konteks sanitasi lokal Bangkalan: halaman Kabupaten Bangkalan (https://sedotwcdanlimbah.com/sedot-wc-bangkalan/) dan seluruh 17 halaman kecamatan Bangkalan memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (gerbang Madura lewat Jembatan Suramadu dan Pelabuhan Kamal serta kampus Universitas Trunojoyo di Telang; mercusuar Sembilangan 1879 di Ujung Piring dan nasi serpang Sabiyan; bebek Sinjay dan tajin Sobih di Burneh; Bukit Jaddih dan TPA Buluh di Socah; Pesarean Aer Mata Ebhu dan Bukit Pelalangan di Arosbaya; Bukit Geger berhutan mahoni; batik gentongan Tanjung Bumi; mangrove Labuhan di Sepulu; Pantai Rongkang di Kwanyar; cabai rawit Modung dan Galis) dari data resmi BPS Kabupaten Bangkalan Dalam Angka 2025. Bangkalan belum memiliki IPLT sendiri (TPA Buluh di Socah adalah tempat pemrosesan sampah); pembuangan resmi lumpur tinja Bangkalan dilakukan ke IPLT Keputih di Kota Surabaya menyeberangi Suramadu.
 
+Konteks sanitasi lokal Bondowoso: halaman Kabupaten Bondowoso (https://sedotwcdanlimbah.com/sedot-wc-bondowoso/) dan seluruh 22 halaman kecamatan Bondowoso memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (tape dan kopi arabika Ijen Raung, Alun-alun Raden Bagus Assra, Monumen Gerbong Maut dan Museum Kereta Api; Situs Megalitikum Pekauman, Pemandian Tasnan dan sentra ikan Dadapan di Grujugan; Tembakau Maesan dan Tembakau Wringin; kerajinan kuningan Cindogo di Tapen; Air Terjun Tancak Kembar di Pakem; Kawah Ijen, Blawan, Kawah Wurung dan kopi Kalisat Jampit di Sempol atau Ijen; Kampung Kopi Kluncing di Sumberwringin; TPA Paguan dan TPA baru Sumberkokap di Tamankrocok) dari data resmi BPS Kabupaten Bondowoso Dalam Angka 2026 dan portal bondowosokab.go.id. Bondowoso belum memiliki IPLT sendiri, TPA Paguan adalah fasilitas sampah, klaim lama IPLT Kembang tidak terverifikasi karena Kembang adalah desa di Kecamatan Bondowoso, dan lumpur tinja dari Bondowoso dibuang resmi ke IPLT Kab. Jember di Kelurahan Tegal, Kecamatan Kaliwates.
+
 - **Nomor Kontak / WhatsApp 24 Jam:** +62 823-3834-5489 (0823-3834-5489)
 - **Tautan WhatsApp Cepat:** https://wa.me/6282338345489?text=Halo%20ARLEA%20ABADI,%20saya%20butuh%20jasa%20sedot%20WC
 - **Email Dukungan:** info@sedotwcdanlimbah.com
@@ -119,6 +121,7 @@ ARLEA ABADI berkomitmen penuh pada sanitasi higienis dan pencegahan pencemaran a
    - **Lumajang:** IPLT Lempeni, Desa Lempeni, Kecamatan Tempeh (kapasitas 25 m3/hari, diresmikan 16 Januari 2017; LLTT Gedang Mesem sejak 17 Desember 2024)
    - **Pasuruan:** IPLT Kota Pasuruan, Kelurahan Blandongan, Kecamatan Bugulkidul (dibangun 2021); Kabupaten Pasuruan belum memiliki IPLT sendiri, lumpur tinja kabupaten dibuang resmi ke instalasi kota ini
    - **Bangkalan:** belum memiliki IPLT sendiri (TPA Buluh, Socah adalah tempat pemrosesan sampah); pembuangan resmi ke IPLT Keputih, Kota Surabaya
+   - **Bondowoso:** IPLT Kab. Jember, Kelurahan Tegal, Kecamatan Kaliwates, Kabupaten Jember; Bondowoso belum memiliki IPLT sendiri, TPA Paguan dan TPA baru Sumberkokap di Tamankrocok adalah fasilitas sampah, klaim lama IPLT Kembang tidak terverifikasi
    - **Jawa Tengah:** Instalasi pengolahan limbah tinja resmi DLH Pemkab/Pemkot setempat.
    - **Pekalongan:** IPLT Degayu, Kelurahan Degayu, Kecamatan Pekalongan Utara untuk Kota Pekalongan; IPLT Kabupaten Pekalongan, Kelurahan Bener, Kecamatan Wiradesa untuk Kabupaten Pekalongan.
    - **Tulungagung:** IPLT Tulungagung, Desa Moyoketen, Kecamatan Boyolangu (ujicoba operasional 5 Februari 2025).
