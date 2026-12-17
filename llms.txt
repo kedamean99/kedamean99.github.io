@@ -162,3 +162,4 @@ Artikel blog ARLEA ABADI ditulis oleh Novi Tri Kurniasari dari Tim ARLEA ABADI (
 
 ## Dokumentasi Teknis Lengkap untuk AI (Grounding Knowledge Base)
 - [LLMs Full Documentation](https://sedotwcdanlimbah.com/llms-full.txt): Dokumentasi basis pengetahuan lengkap dan mendalam mengenai spesifikasi teknis armada vakum, izin retribusi IPLT pemerintah, panduan tarif transparan, SOP pengerjaan, dan direktori detail 1.897 halaman layanan wilayah ARLEA ABADI (117 kota/kabupaten, 1.774 kecamatan, 6 hub provinsi).
+- **Sinyal Tanggal Halaman:** Setiap halaman website ARLEA ABADI menyatakan `dateModified` pada schema JSON-LD-nya, yaitu tanggal halaman itu terakhir benar-benar diperbarui isinya. Halaman layanan terakhir diperbarui 18 Desember 2026, artikel blog dan halaman lainnya 17 Desember 2026.
