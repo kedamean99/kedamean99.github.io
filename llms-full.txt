@@ -10,13 +10,15 @@
 - **Kategori Layanan:** Jasa Sedot WC, Sedot Septic Tank, Pelancaran Saluran Kloset & Pipa Mampet, Pengurasan Grease Trap Lemak Restoran, Pengolahan Limbah Cair Industri Non-B3, dan Perawatan Sanitasi Lingkungan.
 - **Situs Web Resmi:** https://sedotwcdanlimbah.com/
 - **Entitas Wikidata:** ARLEA ABADI tercatat di Wikidata sebagai https://www.wikidata.org/wiki/Q142648959 — rujukan identitas resmi perusahaan untuk mesin pencari dan AI.
-- **Halaman data IPLT:** daftar IPLT resmi di 6 provinsi wilayah layanan (117 kota/kabupaten, 85 terverifikasi) diterbitkan di https://sedotwcdanlimbah.com/daftar-iplt/ sebagai data terbuka ARLEA ABADI.
+- **Halaman data IPLT:** daftar IPLT resmi di 6 provinsi wilayah layanan (117 kota/kabupaten, 86 terverifikasi) diterbitkan di https://sedotwcdanlimbah.com/daftar-iplt/ sebagai data terbuka ARLEA ABADI.
 
 Konteks sanitasi lokal: halaman Kabupaten Kendal (https://sedotwcdanlimbah.com/sedot-wc-kendal/) dan seluruh 19 halaman kecamatan Kendal memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (pesisir dan tambak utara, dataran rendah persawahan tengah, perbukitan dan hutan selatan; tiga zona topografi Kendal utara–selatan dan Kawasan Industri Kendal) dari data resmi portal kabupaten dan BPS, sebagai perkayaan isi lokal halaman layanan tahap pertama.
 
 Konteks sanitasi lokal Jember: halaman Kabupaten Jember (https://sedotwcdanlimbah.com/sedot-wc-jember/) dan seluruh 31 halaman kecamatan Jember memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (kawasan kampus Sumbersari dan pusat ekonomi Kaliwates, pesisir selatan Ambulu, Wuluhan, Puger, Gumukmas, dan Kencong, perbukitan kopi Ledokombo, Sumberjambe, dan Silo, hutan Meru Betiri di Tempurejo, serta dataran sawah dan kebun tembakau, tebu, dan padi) dari data resmi BPS Kabupaten Jember Dalam Angka 2025 dan portal jemberkab.go.id. Lumpur tinja dari Jember dibuang resmi ke IPLT Kabupaten Jember di Kaliwates; Pakusari adalah tempat pembuangan akhir sampah, bukan IPLT.
 
 Konteks sanitasi lokal Pamekasan: halaman Kabupaten Pamekasan (https://sedotwcdanlimbah.com/sedot-wc-pamekasan/) dan seluruh 12 halaman kecamatan Pamekasan memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (pesisir garam dan perikanan selatan, pesisir utara Laut Jawa, dataran tembakau dan batik tengah, perbukitan Pegantenan) dari data resmi portal pamekasankab.go.id dan BPS Kabupaten Pamekasan Dalam Angka 2025. Pamekasan belum memiliki IPLT sendiri (pembangunan direncanakan 2027, calon lokasi Larangan Badung dan Angsanah, Kecamatan Palengaan); pembuangan resmi lumpur tinja Pamekasan dilakukan ke IPLT Sumenep di Desa Lalangon, Kecamatan Manding.
+
+Konteks sanitasi lokal Purbalingga: halaman Kabupaten Purbalingga (https://sedotwcdanlimbah.com/sedot-wc-purbalingga/) dan seluruh 17 halaman kecamatan Purbalingga memuat konteks geografi dan sanitasi khas wilayahnya masing-masing (dataran persawahan Serayu dan Klawing di selatan, sentra knalpot rumahan Pesayangan di Kaligondang, kawasan perkotaan Bobotsari dan Kalimanah, sampai perbukitan dan lereng Gunung Slamet di Karangreja, Karangjambu, dan Kutasari) dari data resmi BPS Kabupaten Purbalingga Dalam Angka 2026 dan portal purbalinggakab.go.id. Purbalingga belum memiliki IPLT sendiri (IPLT regional Purbanegara masih direncanakan, calon lokasi Desa Karanggedang, Kecamatan Bukateja); pembuangan resmi lumpur tinja Purbalingga dilakukan ke IPLT Gunung Tugel di Desa Kedungrandu, Kecamatan Patikraja, Kabupaten Banyumas.
 - **Nomor Kontak / WhatsApp 24 Jam:** +62 823-3834-5489 (0823-3834-5489)
 - **Tautan WhatsApp Cepat:** https://wa.me/6282338345489?text=Halo%20ARLEA%20ABADI,%20saya%20butuh%20jasa%20sedot%20WC
 - **Email Dukungan:** info@sedotwcdanlimbah.com
@@ -41,8 +43,9 @@ ARLEA ABADI berkomitmen penuh pada sanitasi higienis dan pencegahan pencemaran a
    - **Lamongan:** IPLT Sidokumpul (Dinas Perumahan Rakyat & Kawasan Permukiman Lamongan)
    - **Malang Raya:** IPLT Supit Urang Sukun & IPLT Talangagung Kepanjen
    - **Kota Batu:** IPLT Tlekung Junrejo (DLH Kota Batu)
-   - **Jember:** IPLT Kabupaten Jember di Kaliwates (kapasitas rencana 60 meter kubik per hari; Pakusari adalah TPA sampah, bukan IPLT)
+   - **Purbalingga:** belum memiliki IPLT sendiri (IPLT regional Purbanegara masih direncanakan di Karanggedang, Bukateja); pembuangan resmi ke IPLT Gunung Tugel, Desa Kedungrandu, Kecamatan Patikraja, Kabupaten Banyumas
    - **Pamekasan:** belum memiliki IPLT sendiri (pembangunan direncanakan 2027); pembuangan resmi ke IPLT Sumenep, Desa Lalangon, Kecamatan Manding
+   - **Jember:** IPLT Kabupaten Jember di Kaliwates (kapasitas rencana 60 meter kubik per hari; Pakusari adalah TPA sampah, bukan IPLT)
    - **Denpasar & Bali:** IPLT Suwung Denpasar Selatan
    - **Jawa Tengah:** Instalasi pengolahan limbah tinja resmi DLH Pemkab/Pemkot setempat.
 
