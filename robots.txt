@@ -15,23 +15,18 @@ Disallow: /cdn-cgi/
 
 User-agent: SemrushBot
 Allow: /
-Crawl-delay: 5
 
 User-agent: SemrushBot-SA
 Allow: /
-Crawl-delay: 5
 
 User-agent: AhrefsBot
 Allow: /
-Crawl-delay: 5
 
 User-agent: DotBot
 Allow: /
-Crawl-delay: 5
 
 User-agent: PetalBot
 Allow: /
-Crawl-delay: 5
 
 # ==========================================
 # DEEPSEEK AI
@@ -172,5 +167,4 @@ Allow: /
 # SITEMAP & HOST
 # ==========================================
 
-Host: https://sedotwcdanlimbah.com
 Sitemap: https://sedotwcdanlimbah.com/sitemap-index.xml
